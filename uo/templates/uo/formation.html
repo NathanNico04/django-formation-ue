@@ -1,0 +1,26 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+
+{% block content %}
+<div class="d-flex justify-content-center align-items-center" style="height: 80vh;">
+    <div class="text-center">
+        <h1 class="mb-3"><b>{{ formation.intitule }}</b></h1>
+        <h2 class="mb-3">{{ formation.description }}</h2>
+
+        <h3 class="mb-3"><b>Responsable de la formation</b> : {{ formation.responsable.get_full_name }}</h3>
+
+        <h4 class="mb-3">Unités d'Enseignement (UE) Rattachées</h4>
+        <ul class="list-group mb-3">
+            {% for ue in ues %}
+                <li class="list-group-item">{{ ue.titre }}</li>
+            {% endfor %}
+        </ul>
+        {% if user == formation.responsable %}
+            <a href="{% url 'details' formation.id %}" class="btn btn-warning mt-3">Voir les détails de la formation</a>
+        {% endif %}
+        <a href="{% url 'all_formation' %}" class="btn btn-primary mt-3">Liste des formations</a>
+        <a href="{% url 'index' %}" class="btn btn-info mt-3">Page principale</a>
+    </div>
+</div>
+{% endblock %}

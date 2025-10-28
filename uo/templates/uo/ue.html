@@ -1,0 +1,35 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="text-center">
+        <h1 class="mb-3">{{ ue.titre }}</h1>
+        <p><b>Description</b> : {{ ue.description }}</p>
+        <p><b>Heures de CM</b> : {{ ue.cm }}</p>
+        <p><b>Heures de TD</b> : {{ ue.td }}</p>
+        <p><b>Heures de TP</b> : {{ ue.tp }}</p>
+        <p><b>Crédits</b> : {{ ue.credits }}</p>
+
+        <h2 class="mt-4">Formations associées</h2>
+        <ul class="list-group mb-3">
+            {% for formation in formations %}
+                <li class="list-group-item">
+                    <a href="{% url 'formation' formation.id %}">{{ formation.intitule }}</a>
+                </li>
+            {% endfor %}
+        </ul>
+
+        <h3 class="mt-4">Responsables</h3>
+        <ul class="list-group mb-3">
+            {% for responsable in ue.responsables.all %}
+                <li class="list-group-item">{{ responsable.get_full_name }}</li>
+            {% endfor %}
+        </ul>
+
+        <a href="{% url 'edit_ue' ue.id %}" class="btn btn-warning mt-3">Modifier</a>
+        <a href="{% url 'delete_ue' ue.id %}" class="btn btn-danger mt-3">Supprimer</a>
+        <a href="{% url 'all_ue' %}" class="btn btn-primary mt-3">Retour à la liste</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,170 @@
+[
+  {
+      "model": "uo.ue",
+      "pk": 1,
+      "fields": {
+          "titre": "Programmation Impérative et Programmation Orientée Objet",
+          "description": "Introduction aux concept de programmation impérative avec C et continuité avec C++ pour le langage orientée objet",
+          "cm": 20,
+          "td": 10,
+          "tp": 5,
+          "credits": "7.00",
+          "formations": [1, 3],
+          "responsables": [2, 3]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 2,
+      "fields": {
+          "titre": "Logique et Lambda Calcul",
+          "description": "Application de logique informatique avec le logiciel Coq",
+          "cm": 20,
+          "td": 15,
+          "tp": 10,
+          "credits": "4.00",
+          "formations": [1, 3, 4],
+          "responsables": [2]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 3,
+      "fields": {
+          "titre": "Conception et Analyse d'Algorithmes",
+          "description": "Optimisation d'algorithmes avec des concepts comme la programmation dynamique.",
+          "cm": 15,
+          "td": 15,
+          "tp": 10,
+          "credits": "4.00",
+          "formations": [1, 3],
+          "responsables": [3]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 4,
+      "fields": {
+          "titre": "Réseaux 1",
+          "description": "Introduction à la compréhension du fonctionnement des réseaux informatiques.",
+          "cm": 20,
+          "td": 10,
+          "tp": 10,
+          "credits": "2.50",
+          "formations": [1, 2],
+          "responsables": [4]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 5,
+      "fields": {
+          "titre": "Anglais",
+          "description": "Langue vivante obligatoire",
+          "cm": 20,
+          "td": 15,
+          "tp": 10,
+          "credits": "2.00",
+          "formations": [1, 2, 3, 4],
+          "responsables": [5]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 6,
+      "fields": {
+          "titre": "Framework Web 1",
+          "description": "Introduction à l'utilisation de framework pour développer des site web comme Django",
+          "cm": 25,
+          "td": 10,
+          "tp": 5,
+          "credits": "2.50",
+          "formations": [1, 2],
+          "responsables": [4]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 7,
+      "fields": {
+          "titre": "Inteligence artificiele",
+          "description": "Introduction à la compréhension du fonctionnent des IA",
+          "cm": 20,
+          "td": 15,
+          "tp": 10,
+          "credits": "6.00",
+          "formations": [3, 4],
+          "responsables": [3]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 8,
+      "fields": {
+          "titre": "Conception Orientée Objet",
+          "description": "Principes et pratiques de développement d'application avec utilisation de design pattern",
+          "cm": 20,
+          "td": 10,
+          "tp": 10,
+          "credits": "4.00",
+          "formations": [1, 3],
+          "responsables": [4]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 9,
+      "fields": {
+          "titre": "Projet Professionnel et Personnel",
+          "description": "Préparation à la création de CV et de lettre de motivation, et introduction au bonnes pratiques dans une entreprise",
+          "cm": 4,
+          "td": 4,
+          "tp": 0,
+          "credits": "2.50",
+          "formations": [1, 2],
+          "responsables": [2]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 10,
+      "fields": {
+          "titre": "Techniques de communication",
+          "description": "Théatre",
+          "cm": 5,
+          "td": 0,
+          "tp": 0,
+          "credits": "2.00",
+          "formations": [1, 2],
+          "responsables": [5]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 11,
+      "fields": {
+          "titre": "Développement mobile",
+          "description": "Développement d'applications mobiles.",
+          "cm": 15,
+          "td": 15,
+          "tp": 10,
+          "credits": "6.00",
+          "formations": [3, 4],
+          "responsables": [3]
+      }
+  },
+  {
+      "model": "uo.ue",
+      "pk": 12,
+      "fields": {
+          "titre": "Gestion de projets informatiques",
+          "description": "Principes et pratiques de la gestion de projets informatiques.",
+          "cm": 20,
+          "td": 10,
+          "tp": 10,
+          "credits": "3.00",
+          "formations": [2, 4],
+          "responsables": [4]
+      }
+  }
+]

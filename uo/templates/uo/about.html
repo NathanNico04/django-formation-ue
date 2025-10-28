@@ -1,0 +1,24 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+{% block content %}
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Auteurs du site</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <ul class="list-group">
+        <li class="list-group-item text-center">Maximilien Goujon</li>
+        <li class="list-group-item text-center">Théo Cretel</li>
+        <li class="list-group-item text-center">Nathan Nicolessi</li>
+        <li class="list-group-item text-center">Lisa Blavot</li>
+      </ul>
+    </div>
+  </div>
+  <footer class="mt-5">
+    <p class="text-center text-muted">Application Gestionnaire de catalogue de formation universitaire, développée pour le CT de Framework Web, Université d’Orléans, 2024</p>
+  </footer>
+  <div class="d-flex justify-content-center mt-4">
+    <a href="{% url 'index' %}" class="btn btn-primary">Retour</a>
+  </div>
+</div>
+{% endblock %}

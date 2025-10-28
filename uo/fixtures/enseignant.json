@@ -1,0 +1,92 @@
+[
+  {
+       "model": "auth.user",
+       "pk": 1,
+       "fields": {
+            "password": "pbkdf2_sha256$870000$q6y9JqfqSibfQaiAp4MUut$HN3mua5v3npsv4o3GnQOm6Y7myIkvkhyhNph59c31yw=",
+            "last_login": "2024-12-20T02:39:31.358Z",
+            "is_superuser": true,
+            "username": "ct",
+            "first_name": "",
+            "last_name": "",
+            "email": "ct@framework.web",
+            "is_staff": true,
+            "is_active": true,
+            "date_joined": "2024-12-20T02:39:05.531Z",
+            "groups": [],
+            "user_permissions": []
+       }
+  },
+  {
+       "model": "auth.user",
+       "pk": 2,
+       "fields": {
+            "password": "pbkdf2_sha256$870000$ybARqb1q1FkvrqPtU5ALJB$SUHfY/gFwKxSKesss7b6p6vQ6APSw15TdMfQ0GxI9Bc=",
+            "last_login": null,
+            "is_superuser": false,
+            "username": "frederic",
+            "first_name": "Frédéric",
+            "last_name": "Loulergue",
+            "email": "frederic.loulergue@univ-orleans.fr",
+            "is_staff": false,
+            "is_active": true,
+            "date_joined": "2024-12-20T02:40:39Z",
+            "groups": [],
+            "user_permissions": []
+       }
+  },
+  {
+       "model": "auth.user",
+       "pk": 3,
+       "fields": {
+            "password": "pbkdf2_sha256$870000$kL5FCT0ZPt7XMEaFL3bWDS$Z/2hrwHCdc8QlkNgZLOU++jZfZoWdCk86palvtQNjUw=",
+            "last_login": null,
+            "is_superuser": false,
+            "username": "jeanmichel",
+            "first_name": "Jean-Michel",
+            "last_name": "Couvreur",
+            "email": "jeanmichel.couvreur@univ-orleans.fr",
+            "is_staff": false,
+            "is_active": true,
+            "date_joined": "2024-12-20T02:41:00Z",
+            "groups": [],
+            "user_permissions": []
+       }
+  },
+  {
+       "model": "auth.user",
+       "pk": 4,
+       "fields": {
+            "password": "pbkdf2_sha256$870000$ibsbNVu0CvdgaGF6C1HcV0$LH9QGSUw/jzYCovYv6qPIDYeqKRqltCtnQr6K/avvwk=",
+            "last_login": null,
+            "is_superuser": false,
+            "username": "timothee",
+            "first_name": "Timothée",
+            "last_name": "Martinod",
+            "email": "timothee.martinod@univ-orleans.fr",
+            "is_staff": false,
+            "is_active": true,
+            "date_joined": "2024-12-20T02:41:30Z",
+            "groups": [],
+            "user_permissions": []
+       }
+  },
+  {
+       "model": "auth.user",
+       "pk": 5,
+       "fields": {
+            "password": "pbkdf2_sha256$870000$k2INoQKLcTiNm3WnH6VhUd$n0TP0cSxoZ3vCoS0PPMh1Z0awxCia9CJWlIn05wRphw=",
+            "last_login": null,
+            "is_superuser": false,
+            "username": "sebastien",
+            "first_name": "Sébastien",
+            "last_name": "Rivault",
+            "email": "sebastien.rivault@univ-orleans.fr",
+            "is_staff": false,
+            "is_active": true,
+            "date_joined": "2024-12-20T02:41:48Z",
+            "groups": [],
+            "user_permissions": []
+       }
+  }
+  ]

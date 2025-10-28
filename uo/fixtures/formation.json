@@ -1,0 +1,38 @@
+[
+  {
+      "model": "uo.formation",
+      "pk": 1,
+      "fields": {
+          "intitule": "Licence Informatique — Parcours Ingénierie informatique",
+          "description": "Une formation dédiée à l'ingénierie informatique.",
+          "responsable": 2
+      }
+  },
+  {
+      "model": "uo.formation",
+      "pk": 2,
+      "fields": {
+          "intitule": "Licence Informatique — Parcours MIAGE",
+          "description": "Une formation orientée vers la méthode informatique appliquée à la gestion des entreprises.",
+          "responsable": 3
+      }
+  },
+  {
+      "model": "uo.formation",
+      "pk": 3,
+      "fields": {
+          "intitule": "Master Informatique",
+          "description": "Une formation avancée en informatique.",
+          "responsable": 4
+      }
+  },
+  {
+      "model": "uo.formation",
+      "pk": 4,
+      "fields": {
+          "intitule": "Master MIAGE",
+          "description": "Une formation de niveau master en méthode informatique appliquée à la gestion des entreprises.",
+          "responsable": 5
+      }
+  }
+]

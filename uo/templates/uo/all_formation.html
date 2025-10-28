@@ -1,0 +1,22 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="mb-4 text-center">Liste des Formations</h1>
+    <ul class="list-group">
+        {% for formation in all_formation %}
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                {{ formation.intitule }}
+                <div>
+                    <a href="{% url 'formation' formation.id %}" class="btn btn-info btn-sm me-2">Voir Détails</a>
+                </div>
+            </li>
+        {% endfor %}
+    </ul>
+    <div class="d-flex justify-content-center mt-4">
+        <a href="{% url 'index' %}" class="btn btn-primary">Retour</a>
+    </div>
+</div>
+{% endblock %}

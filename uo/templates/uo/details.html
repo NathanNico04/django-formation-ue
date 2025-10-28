@@ -1,0 +1,28 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="mb-4 text-center">Détails de la Formation: {{ formation.intitule }}</h1>
+
+    <p><strong>Nombre d'UE rattachées à la formation:</strong> {{ total_ue }}</p>
+
+    <h2 class="mt-4">Liste des Responsables d'UE</h2>
+    <ul class="list-group mb-4">
+        {% for responsable in responsables %}
+            <li class="list-group-item">{{ responsable.get_full_name }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2 class="mt-4">Volumes Horaires</h2>
+    <p><strong>Volume total de CM:</strong> {{ total_cm }} heures</p>
+    <p><strong>Volume total de TD:</strong> {{ total_td }} heures</p>
+    <p><strong>Volume total de TP:</strong> {{ total_tp }} heures</p>
+    <p><strong>Volume total en heures équivalent TD:</strong> {{ total_heures_equiv_td }} heures</p>
+    <p><strong>Nombre total d'ECTS:</strong> {{ total_ects }}</p>
+
+    <div class="d-flex justify-content-center mt-4">
+        <a href="{% url 'index' %}" class="btn btn-primary">Retour</a>
+    </div>
+</div>
+{% endblock %}

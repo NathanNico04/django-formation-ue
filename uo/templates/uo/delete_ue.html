@@ -1,0 +1,14 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="mb-4 text-center">Supprimer l'UE</h1>
+    <h2 class="text-center">Êtes-vous sûr de vouloir supprimer l'UE "{{ ue.titre }}" ?</h2>
+    <form method="post" class="text-center">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger me-2">Confirmer la suppression</button>
+        <a href="{% url 'ue' ue.id %}" class="btn btn-secondary">Annuler</a>
+    </form>
+</div>
+{% endblock %}

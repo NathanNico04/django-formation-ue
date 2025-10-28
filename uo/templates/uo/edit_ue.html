@@ -1,0 +1,17 @@
+{% extends "uo/menu.html" %}
+{% load django_bootstrap5 %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="mb-4 text-center">Modifier l'UE {{ ue.titre }}</h1>
+    <form method="post" class="needs-validation" novalidate>
+        {% csrf_token %}
+        {% bootstrap_form form %}
+        <div class="d-flex justify-content-center mt-4">
+            <button type="submit" class="btn btn-success me-2">Enregistrer</button>
+            <a href="{% url 'all_ue' %}" class="btn btn-primary me-2">Retour à la liste</a>
+            <a href="{% url 'index' %}" class="btn btn-info">Retour</a>
+        </div>
+    </form>
+</div>
+{% endblock %}
